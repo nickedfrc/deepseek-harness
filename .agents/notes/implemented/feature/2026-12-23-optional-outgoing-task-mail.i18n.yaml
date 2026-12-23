@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-12-23-optional-outgoing-task-mail.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-12-23-optional-outgoing-task-mail.md
+/agent-note-optional-outgoing-task-mail:
+  en: 32d141a3fcec6fd2
+  zh: 208134783becf342
+/agent-note-optional-outgoing-task-mail/problem:
+  en: bc5c99c022a35bed
+  zh: bc0e1ba97ff25477
+/agent-note-optional-outgoing-task-mail/decision:
+  en: be0009060c90a40a
+  zh: ff072ac55295fbdf
+/agent-note-optional-outgoing-task-mail/alternatives-considered:
+  en: de86a7a220bf57a4
+  zh: 42bc9c10abb3f114
+/agent-note-optional-outgoing-task-mail/consequences:
+  en: 9ac9545357d91bf1
+  zh: 056d4126873d71fd

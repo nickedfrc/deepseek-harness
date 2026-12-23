@@ -1,0 +1,58 @@
+.panel {
+  max-width: 640px;
+  color: var(--dsw-alias-label-primary);
+  font-size: 13px;
+}
+
+.form,
+.field {
+  display: grid;
+  gap: 12px;
+  margin-block: 16px;
+}
+
+.form label,
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.panel input,
+.panel select,
+.panel textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 0.5px solid var(--dsw-alias-border-l1);
+  border-radius: var(--dsw-radius-sm);
+  background: var(--dsw-specific-menu);
+  color: inherit;
+  font: inherit;
+}
+
+.panel textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.check,
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.check input {
+  width: auto;
+}
+
+.hint {
+  color: var(--dsw-alias-label-tertiary);
+  line-height: 1.6;
+}
+
+.error {
+  color: var(--dsw-alias-state-error-primary);
+}

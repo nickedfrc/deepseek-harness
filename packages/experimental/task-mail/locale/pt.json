@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Outgoing mail",
+    "description": "Optional outgoing SMTP mail and goal status reports with locally stored credentials."
+  }
+}

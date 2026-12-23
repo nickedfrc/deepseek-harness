@@ -101,6 +101,13 @@ const GROUP_ORDER = [
 
 const SERVICE_ROLES: ServiceRole[] = [
   {
+    key: 'taskMail',
+    pkg: 'task-mail',
+    title: 'Outgoing task mail',
+    mode: 'service',
+    note: 'Owner-controlled SMTP mailbox and opt-in generic reports over existing task events.',
+  },
+  {
     key: 'deviceHub',
     pkg: 'device-hub',
     title: 'Device directory',

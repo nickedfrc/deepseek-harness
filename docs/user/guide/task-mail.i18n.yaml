@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for task-mail.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/task-mail.md
+/outgoing-mail:
+  en: 061060a5ca371e7a
+  zh: 1911fbfbdd7d85cd
+/outgoing-mail/enable-the-plugin:
+  en: 183eac669c286a42
+  zh: b0af3444ab145ac2
+/outgoing-mail/send-a-message:
+  en: 868c50937a742ba4
+  zh: 39fdadd142f6022d
+/outgoing-mail/receive-task-reports:
+  en: 4a0104410a411f03
+  zh: f7e8d142fd0a1ac1
+/outgoing-mail/stored-data:
+  en: cf4cc278045c8e2b
+  zh: 94c0ea90872e4159

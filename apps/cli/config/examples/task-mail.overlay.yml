@@ -1,0 +1,4 @@
+# Optional owner-controlled SMTP mailbox. No account or recipient is configured here.
+- insert:
+    - id: task-mail
+      name: '@deepseek-ai/dsh-task-mail'

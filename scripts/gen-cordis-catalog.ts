@@ -43,6 +43,7 @@ export { REGION_BEGIN, REGION_END }
  * errors, so the partition can never silently drift from the service API.
  */
 export const SERVICE_PAGE: Record<string, string> = {
+  taskMail: 'task-mail.md',
   headlessStartup: 'boot.md',
   translator: 'translation.md',
   cotTranslation: 'translation.md',
@@ -354,6 +355,10 @@ export const EVENT_WALK_EXEMPTIONS: Record<string, string> = {
  * appear on more than one page.
  */
 export const LINK_MAP: Readonly<Record<string, string>> = {
+  MailAccount: 'task-mail.md#account-and-messages',
+  MailPreferences: 'task-mail.md#account-and-messages',
+  MailMessage: 'task-mail.md#account-and-messages',
+  MailState: 'task-mail.md#visible-state',
   DeviceAttributeKey: '../../packages/host/device-hub/README.md#add-device-attributes',
   DeviceAttributeMap: '../../packages/host/device-hub/README.md#add-device-attributes',
   DeviceAttributeOptions: '../../packages/host/device-hub/README.md#add-device-attributes',

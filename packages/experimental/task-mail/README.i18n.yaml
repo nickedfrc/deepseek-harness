@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/task-mail/README.md
+/:
+  en: 15efa5d3551bfcc2
+  zh: 25481f9e2224e490
+/deepseek-ai-dsh-task-mail:
+  en: f949632ec8227d01
+  zh: 3902ced91367ce2e
+/deepseek-ai-dsh-task-mail/summary:
+  en: df03e997f2242d52
+  zh: 840ac336c1bae9b4
+/deepseek-ai-dsh-task-mail/table-of-contents:
+  en: 23386452a66b2fbd
+  zh: 222ca8193e355233
+/deepseek-ai-dsh-task-mail/use-this-package:
+  en: f411ae8be6a21ab1
+  zh: 39ebec0fc11d947f
+/deepseek-ai-dsh-task-mail/use-this-package/data-handling:
+  en: 010f89a9c4a75600
+  zh: bee11af872c23f2c
+/deepseek-ai-dsh-task-mail/understand-the-implementation:
+  en: c455937d7bbf19b1
+  zh: a305f24a0aa876f7
+/deepseek-ai-dsh-task-mail/further-exploration:
+  en: ffc95ea463046077
+  zh: 5c03a8d5f0cd2ba9
+/deepseek-ai-dsh-task-mail/model-experience:
+  en: c18e9f51823e8d84
+  zh: 097fba4a2ef3e2b5
+/deepseek-ai-dsh-task-mail/model-experience/kv-cache-effect:
+  en: fd82aeb8ab7a1d5f
+  zh: 9622545566dd6288
+/deepseek-ai-dsh-task-mail/known-limitations-and-deferred-work:
+  en: 205827214d277de5
+  zh: d3f8193938903ebb
+/deepseek-ai-dsh-task-mail/known-limitations-and-deferred-work/dev-note:
+  en: ae4239ce34137f43
+  zh: 0cde000cb17a0a63

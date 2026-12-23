@@ -5611,6 +5611,43 @@ export const SERVICE_API: readonly ServiceApiEntry[] = [
     ],
   },
   {
+    key: 'taskMail',
+    summary: 'Mail credentials use the configured credential provider, outside Session data.',
+    description: 'Mail credentials use the configured credential provider, outside Session data.',
+    methods: [
+      {
+        signature: '@Remote async state(): Promise<MailState>',
+        description: 'Read mailbox settings without exposing the password.',
+        parameters: [],
+        returns: 'Account presence, recipient preferences and last delivery status.',
+      },
+      {
+        signature: '@Remote async connect(input: MailAccount): Promise<MailState>',
+        description: 'Verify an SMTP login without sending mail, then save it with reports disabled.',
+        parameters: [{ name: 'input', description: 'Owner-supplied SMTP account and app password.' }],
+        returns: 'Saved account presence, empty recipients and disabled reports.',
+      },
+      {
+        signature: '@Remote async configure(input: MailPreferences): Promise<MailState>',
+        description: 'Save recipients and invalidate delivery queued for previous settings.',
+        parameters: [{ name: 'input', description: 'Recipient addresses and the explicit report preference.' }],
+        returns: 'Updated mailbox settings without the password.',
+      },
+      {
+        signature: '@Remote async send(input: MailMessage): Promise<MailState>',
+        description: 'Send a user-written plain-text message independently of goals and reports.',
+        parameters: [{ name: 'input', description: 'Explicitly selected recipients, subject and body.' }],
+        returns: 'Mailbox settings and the latest delivery status.',
+      },
+      {
+        signature: '@Remote async disconnect(): Promise<MailState>',
+        description: 'Delete saved mail settings and abort queued reports and active message sends.',
+        parameters: [],
+        returns: 'Disconnected state with empty recipients and reports disabled.',
+      },
+    ],
+  },
+  {
     key: 'terminalController',
     summary: 'Typed Remote control of transient Session-owned terminal processes.',
     description: 'Typed Remote control of transient Session-owned terminal processes.',
@@ -10535,6 +10572,22 @@ export const TYPE_API: readonly TypeApiEntry[] = [
   {
     name: 'LspRange',
     declaration: 'export interface LspRange {\n    readonly start: LspPosition;\n    readonly end: LspPosition;\n}',
+  },
+  {
+    name: 'MailAccount',
+    declaration: 'export interface MailAccount {\n    host: string;\n    port: number;\n    security: \'tls\' | \'starttls\';\n    username: string;\n    password: string;\n    from: string;\n}',
+  },
+  {
+    name: 'MailMessage',
+    declaration: 'export interface MailMessage {\n    to: string[];\n    subject: string;\n    text: string;\n}',
+  },
+  {
+    name: 'MailPreferences',
+    declaration: 'export interface MailPreferences {\n    to: string[];\n    reports: boolean;\n}',
+  },
+  {
+    name: 'MailState',
+    declaration: 'export interface MailState {\n    account: Omit<MailAccount, \'password\'> | null;\n    preferences: MailPreferences;\n    lastDelivery: \'none\' | \'sent\' | \'failed\';\n}',
   },
   {
     name: 'ManagementError',

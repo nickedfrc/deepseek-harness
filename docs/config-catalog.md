@@ -5286,6 +5286,29 @@ export interface Config {
 ```
 <!-- END GENERATED config-catalog:@deepseek-ai/dsh-system-prompt -->
 
+<!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-task-mail -->
+<a id="deepseek-aidsh-task-mail"></a>
+
+## `@deepseek-ai/dsh-task-mail`
+
+- `inject`: `credentials` · `typert`
+- `source`: [`packages/experimental/task-mail/src/index.ts`](../packages/experimental/task-mail/src/index.ts)
+
+```ts config-catalog
+/** SMTP operation and report-memory limits. */
+export interface Config {
+  /** Connection and greeting deadline in milliseconds. */
+  connectionTimeoutMs: number
+  /** Idle socket deadline in milliseconds. */
+  socketTimeoutMs: number
+  /** Maximum reports waiting for delivery. */
+  maxQueuedReports: number
+  /** Maximum recently delivered event identities retained for deduplication. */
+  dedupeLimit: number
+}
+```
+<!-- END GENERATED config-catalog:@deepseek-ai/dsh-task-mail -->
+
 <!-- BEGIN GENERATED config-catalog:@deepseek-ai/dsh-tencent-docs -->
 <a id="deepseek-aidsh-tencent-docs"></a>
 
