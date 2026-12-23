@@ -86,6 +86,8 @@ The mailbox supports outgoing SMTP mail:
 <details>
 <summary>Working context for maintainers</summary>
 
+AI assistance covers the plugin design, implementation, tests and documentation.
+
 The [outgoing-mail decision](../../../.agents/notes/implemented/feature/2026-12-23-optional-outgoing-task-mail.md) records why recipients and reports require separate opt-in and why reports omit conversation content.
 
 </details>

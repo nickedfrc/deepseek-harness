@@ -86,6 +86,8 @@ Host 需要 `credentials` 和 `typert`；浏览器需要现有的插件页面、
 <details>
 <summary>维护者工作背景</summary>
 
+AI 辅助覆盖插件设计、实现、测试和文档。
+
 [发件邮箱决策](../../../.agents/notes/implemented/feature/2026-12-23-optional-outgoing-task-mail.zh.md) 记录收件人和报告需要分别主动配置，以及报告不包含对话内容的原因。
 
 </details>
